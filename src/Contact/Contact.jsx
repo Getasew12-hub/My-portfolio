@@ -42,36 +42,50 @@ const Contact = () => {
       icon: <Github className="w-5 h-5" />,
       label: "GitHub",
       link: "https://github.com/Aadarsh-max",
+      brandColors: "hover:from-gray-700 hover:to-gray-900",
+      borderColor: "border-gray-600/50",
     },
     {
       icon: <Linkedin className="w-5 h-5" />,
       label: "LinkedIn",
       link: "https://www.linkedin.com/in/aadarsh-shrivastav-686722325",
+      brandColors: "hover:from-blue-600 hover:to-blue-700",
+      borderColor: "border-blue-500/50",
     },
     {
       icon: <Instagram className="w-5 h-5" />,
       label: "Instagram",
       link: "https://instagram.com/hii_aadarshhh",
+      brandColors: "hover:from-pink-500 hover:to-purple-600",
+      borderColor: "border-pink-400/50",
     },
     {
       icon: <MessageCircle className="w-5 h-5" />,
       label: "WhatsApp",
       link: "https://wa.me/7620457148",
+      brandColors: "hover:from-green-500 hover:to-green-600",
+      borderColor: "border-green-400/50",
     },
     {
       icon: <Twitter className="w-5 h-5" />,
       label: "X",
       link: "https://x.com/aaddyshrivastav",
+      brandColors: "hover:from-slate-800 hover:to-black",
+      borderColor: "border-slate-600/50",
     },
     {
       icon: <Facebook className="w-5 h-5" />,
       label: "Facebook",
       link: "https://www.facebook.com/share/196MZezWQY",
+      brandColors: "hover:from-blue-500 hover:to-blue-600",
+      borderColor: "border-blue-400/50",
     },
     {
       icon: <Youtube className="w-5 h-5" />,
       label: "YouTube",
       link: "https://www.youtube.com/@SkillCoder-By_Aadarsh",
+      brandColors: "hover:from-red-500 hover:to-red-600",
+      borderColor: "border-red-400/50",
     },
   ];
 
@@ -112,11 +126,9 @@ const Contact = () => {
             <div className="w-36 h-36 rounded-2xl bg-gradient-to-br from-blue-500 via-purple-500 to-indigo-600 p-1.5">
               <div className="w-full h-full rounded-2xl bg-white flex items-center justify-center overflow-hidden shadow-inner">
                 {/* Profile Image */}
-                <img
-                  src="/aadarsh.jpg"
-                  alt="Aadarsh Shrivastav"
-                  className="w-full h-full object-cover rounded-2xl"
-                />
+                <div className="w-full h-full rounded-2xl bg-gradient-to-br from-blue-100 to-purple-100 flex items-center justify-center">
+                  <User className="w-16 h-16 text-blue-600" />
+                </div>
               </div>
             </div>
             {/* Hover glow effect */}
@@ -175,7 +187,7 @@ const Contact = () => {
                 href={social.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-4 bg-white/80 backdrop-blur-sm border border-blue-200/50 rounded-xl px-5 py-4 hover:bg-gradient-to-r hover:from-blue-600 hover:to-purple-600 hover:text-white hover:border-transparent hover:shadow-xl hover:-translate-y-1 transition-all duration-500 group relative overflow-hidden"
+                className={`flex items-center gap-4 bg-white/80 backdrop-blur-sm border ${social.borderColor} rounded-xl px-5 py-4 hover:bg-gradient-to-r ${social.brandColors} hover:text-white hover:border-transparent hover:shadow-xl hover:-translate-y-1 transition-all duration-500 group relative overflow-hidden`}
                 style={{ animationDelay: `${i * 50}ms` }}
               >
                 {/* Animated background on hover */}
