@@ -125,9 +125,9 @@ const Contact = () => {
             {/* Border wrapper (non-rotating, rounded square) */}
             <div className="w-36 h-36 rounded-2xl bg-gradient-to-br from-blue-500 via-purple-500 to-indigo-600 p-1.5">
               <div className="w-full h-full rounded-2xl bg-white flex items-center justify-center overflow-hidden shadow-inner">
-                {/* Profile Image */}
                 <div className="w-full h-full rounded-2xl bg-gradient-to-br from-blue-100 to-purple-100 flex items-center justify-center">
                   <User className="w-16 h-16 text-blue-600" />
+                <img src="./aadarsh.jpg" />
                 </div>
               </div>
             </div>
