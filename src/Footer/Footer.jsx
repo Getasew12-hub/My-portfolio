@@ -16,45 +16,40 @@ const Footer = () => {
     {
       icon: <Github className="w-5 h-5" />,
       label: "GitHub",
-      link: "https://github.com/Aadarsh-max",
+      link: "https://github.com/Getasew12-hub",
       bg: "bg-gray-800",
     },
     {
       icon: <Linkedin className="w-5 h-5" />,
       label: "LinkedIn",
-      link: "https://www.linkedin.com/in/aadarsh-shrivastav-686722325",
+      link: "#",
       bg: "bg-[#0A66C2]",
     },
     {
       icon: <Instagram className="w-5 h-5" />,
       label: "Instagram",
-      link: "https://instagram.com/hii_aadarshhh",
+      link: "#",
       bg: "bg-[#E4405F]",
     },
     {
       icon: <MessageCircle className="w-5 h-5" />,
       label: "WhatsApp",
-      link: "https://wa.me/7620457148",
+      link: "https://wa.me/251905618733",
       bg: "bg-[#25D366]",
     },
     {
       icon: <Twitter className="w-5 h-5" />,
       label: "X",
-      link: "https://x.com/aaddyshrivastav",
+      link: "https://x.com/TewachewGe33812",
       bg: "bg-black",
     },
     {
       icon: <Facebook className="w-5 h-5" />,
       label: "Facebook",
-      link: "https://www.facebook.com/share/196MZezWQY",
+      link: "#",
       bg: "bg-[#1877F2]",
     },
-    {
-      icon: <Youtube className="w-5 h-5" />,
-      label: "YouTube",
-      link: "https://www.youtube.com/@SkillCoder-By_Aadarsh",
-      bg: "bg-[#FF0000]",
-    },
+  
   ];
 
   return (
@@ -64,7 +59,7 @@ const Footer = () => {
           {/* Brand Section */}
           <div className="text-center">
             <h2 className="text-3xl font-bold text-gray-900">
-              Aadarsh Shrivastav
+              Getasew Tewachew
             </h2>
             <div className="h-1 w-20 bg-blue-600 mx-auto rounded-full mt-2"></div>
             <p className="text-gray-600 text-lg max-w-md mx-auto mt-4">

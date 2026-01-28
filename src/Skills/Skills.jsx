@@ -5,11 +5,10 @@ const categories = [
   {
     title: "Programming Languages",
     skills: [
-      { name: "C", level: 85, icon: "⚙️" },
-      { name: "C++", level: 90, icon: "🔧" },
+      
       { name: "Java", level: 80, icon: "☕" },
       { name: "JavaScript", level: 95, icon: "⚡" },
-      { name: "Python", level: 88, icon: "🐍" }
+      
     ],
     color: "from-blue-600 to-purple-600",
     bgColor: "from-blue-100 to-purple-100",
@@ -23,7 +22,8 @@ const categories = [
       { name: "CSS", level: 90, icon: "🎨" },
       { name: "Tailwind", level: 88, icon: "💨" },
       { name: "MERN Stack", level: 85, icon: "📚" },
-      { name: "Django", level: 75, icon: "🐍" }
+      { name: "PERN Stack", level: 85, icon: "📚" },
+      
     ],
     color: "from-purple-500 to-pink-500",
     bgColor: "from-purple-100 to-pink-100",
@@ -32,11 +32,10 @@ const categories = [
   {
     title: "Database & Backend",
     skills: [
-      { name: "SQL", level: 85, icon: "🗄️" },
-      { name: "MySQL", level: 82, icon: "🐬" },
+      
       { name: "PostgreSQL", level: 82, icon: "🐬" },
       { name: "MongoDB", level: 80, icon: "🍃" },
-      { name: "Node.js", level: 88, icon: "🟢" }
+      { name: "Node.js/Express js", level: 88, icon: "🟢" }
     ],
     color: "from-green-500 to-cyan-500",
     bgColor: "from-green-100 to-cyan-100",
@@ -119,7 +118,7 @@ const Skills = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 text-gray-800 px-8 py-16 relative overflow-hidden">
+    <div id="skills" className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 text-gray-800 px-8 py-16 relative overflow-hidden">
 
       <div 
         className="absolute inset-0 opacity-20"
@@ -246,21 +245,7 @@ const Skills = () => {
         </div>
 
     
-        <div className={`text-center mt-16 opacity-0 animate-fade-in-up`} style={{ animationDelay: '2.1s', animationFillMode: 'forwards' }}>
-          <div className="flex gap-4 justify-center flex-wrap">
-            <Link to='/projects'>
-            <button className="cursor-pointer bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 hover:scale-105">
-              View My Projects
-            </button>
-            </Link>
-
-            <Link to='/contact'>
-            <button className="cursor-pointer border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-full font-semibold hover:bg-blue-600 hover:text-white transition-all duration-300 transform hover:-translate-y-1">
-              Let's Collaborate
-            </button>
-            </Link>
-          </div>
-        </div>
+       
       </div>
 
      

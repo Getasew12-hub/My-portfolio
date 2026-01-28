@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 
 const Github = () => {
-  const username = "Aadarsh-max";
+  const username = "Getasew12-hub";
   const [profile, setProfile] = useState(null);
   const [repos, setRepos] = useState([]);
   const [loadingProfile, setLoadingProfile] = useState(true);
@@ -82,7 +82,7 @@ const Github = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50 flex flex-col items-center p-4 sm:p-6">
+    <div className="min-h-screen bg-gray-50 flex flex-col items-center p-4 sm:p-6 mt-16">
       {error && (
         <div className="w-full max-w-4xl mb-6">
           <div className="bg-red-50 border border-red-200 rounded-2xl p-4 text-red-700 animate-pulse">

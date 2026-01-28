@@ -14,86 +14,86 @@ const MyProjects = () => {
   const projects = [
     {
       id: 1,
-      title: "QuickScribe",
-      subtitle: "Smart Note Taking",
+      title: "Adey Abeba",
+      subtitle: "Ecommerce website",
       description:
-        "Take notes effortlessly with sync, organization, and rich editing.",
-      icon: <FileText className="w-8 h-8" />,
+        "A modern e-commerce platform with user authentication, product management, and payment integration.",
+      icon: "/adeyAbeba.png",
       gradient: "from-blue-600 via-purple-600 to-blue-800",
-      tags: ["React", "Node.js", "MongoDB", "Rich Text"],
-      features: ["Rich Text Editor", "Cloud Sync", "Organization"],
+      tags: ["React", "Node.js", "PostgreSQL", "Stripe"],
+      features: ["User Auth", "Product Management", "Payment Integration"],
       website: "https://notes-frontend-alpha-beryl.vercel.app",
       github: "https://github.com/Aadarsh-max/QuickScribe",
     },
     {
       id: 2,
-      title: "SnipScan",
-      subtitle: "Shorten & Share Links",
+      title: "Car Rental",
+      subtitle: "Car Rental website",
       description:
-        "Create short links, track analytics, and generate QR codes easily.",
-      icon: <LinkIcon className="w-8 h-8" />,
+        " A car rental platform with booking system, user reviews, and admin dashboard.",
+      icon: "/car rental.png",
       gradient: "from-blue-600 via-purple-600 to-blue-800",
-      tags: ["Next.js", "PostgreSQL", "Analytics", "QR Codes"],
-      features: ["Custom Aliases", "Analytics", "QR Generation"],
-      website: "https://url-shortner-frontend-phi.vercel.app",
-      github: "https://github.com/Aadarsh-max/SnipScan",
+      tags: ["React", "Mongrodb", "Google-Auth", "Node.js"],
+      features: ["Car Listings", "Booking System", "User Reviews", "Admin Dashboard"],
+      website: "https://car-rental-iota-ten.vercel.app",
+      github: "https://github.com/Getasew12-hub/Car-rental",
     },
     {
       id: 3,
-      title: "Prepmate AI",
-      subtitle: "AI Interview Prep",
+      title: "Chatty App",
+      subtitle: "Real-time Chat Application",
       description:
-        "Practice interviews with AI feedback and personalized guidance.",
-      icon: <Brain className="w-8 h-8" />,
+        "Chatty App is a real-time chat application that allows users to communicate instantly through text messages",
+      icon: "/chatty.png",
       gradient: "from-blue-600 via-purple-600 to-blue-800",
-      tags: ["AI", "Gemini", "React", "Interview Prep"],
-      features: ["AI-Powered", "Personalized", "Real-time Feedback"],
+      tags: ["React", "Node.js", "Socket.io", "Express.js","PostgreSQL"],
+      features: ["Real-time Messaging", "User Authentication", "Online Status"],
       website: "https://prepmate-ai-nine.vercel.app",
       github: "https://github.com/Aadarsh-max/PrepMateAI",
     },
     {
       id: 4,
-      title: "Expense Tracker",
-      subtitle: "Track Your Expenses",
+      title: "Family Garage",
+      subtitle: "Grage Service Website",
       description:
-        "Monitor spending with beautiful graphs and smart categorization.",
-      icon: <DollarSign className="w-8 h-8" />,
+        " A comprehensive garage service platform with Addimin Dashboard, appointment scheduling and giving the job to the mechanic .",
+      icon: "/familygarage.png",
       gradient: "from-blue-600 via-purple-600 to-blue-800",
-      tags: ["Charts", "Analytics", "Finance", "Dashboard"],
-      features: ["Graphs", "Categories", "Insights"],
-      website: "https://expense-tracker-gamma-dun.vercel.app",
-      github: "https://github.com/Aadarsh-max/Expense-Tracker",
+      tags: ["React", "Node.js", "Charts", "MongoDB"],
+      features: ["Appointment Scheduling", "Mechanic Assignment", "Service History", "Admin Dashboard","Charts"],
+      website: "https://familygarage.vercel.app",
+      github: "https://github.com/Getasew12-hub/Garage_app",
     },
     {
       id: 5,
-      title: "Streamify",
-      subtitle: "Video Calls & Chat",
+      title: "Netflix Clone",
+      subtitle: "Netflix Movie App",
       description:
-        "Connect with friends through chat, video meetings, and screen share.",
-      icon: <Video className="w-8 h-8" />,
+        " A Netflix clone that streams movies and TV shows with user authentication and search functionality.",
+      icon: "/netflix.png",
       gradient: "from-blue-600 via-purple-600 to-blue-800",
-      tags: ["WebRTC", "Chat", "Video Calls", "Meetings"],
-      features: ["Video Calls", "Group Chat", "Screen Share"],
+      tags: [ "React", "TMDB API", "PostgreSQL", "Node.js"],
+      features: ["User Auth", "Movie Streaming","Search Functionality"," Responsive Design"],
       website: "https://streamify-app-47nz.onrender.com",
       github: "https://github.com/Aadarsh-max/Streamify",
     },
     {
       id: 6,
-      title: "Resume Builder",
-      subtitle: "Build Your Resume",
+      title: "Dating App",
+      subtitle: "Dating web application",
       description:
-        "Create professional resumes with modern designs and export options.",
-      icon: <Sparkles className="w-8 h-8" />,
+        " A dating application with user profiles, matching algorithm, and chat functionality.",
+      icon: "/dating.png",
       gradient: "from-blue-600 via-purple-600 to-blue-800",
-      tags: ["Templates", "PDF Export", "Customization"],
-      features: ["Themes", "PDF Export", "Customization"],
+      tags: ["React", "Node.js", "MongoDB", "Socket.io"],
+      features: ["User Profiles", "Matching Algorithm", "Chat Functionality","Swipe Feature"],
       website: "https://resume-three-cyan.vercel.app",
       github: "https://github.com/Aadarsh-max/Resume-Builder",
     },
   ];
 
   return (
-    <section className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 py-20 px-4 sm:px-6 relative">
+    <section id="projects" className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 py-20 px-4 sm:px-6 relative">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-16 px-4">
@@ -116,7 +116,7 @@ const MyProjects = () => {
           {projects.map((project) => (
             <div
               key={project.id}
-              className="relative bg-white/70 backdrop-blur-md rounded-2xl border border-blue-200 overflow-hidden shadow-md transition-all duration-500 hover:scale-105"
+              className="relative bg-white/70 backdrop-blur-md rounded-2xl border border-blue-200 overflow-hidden shadow-md transition-all duration-500 hover:scale-105 pt-10"
             >
               {/* Gradient Overlay */}
               <div
@@ -152,9 +152,12 @@ const MyProjects = () => {
               <div className="relative p-6 sm:p-8">
                 {/* Icon */}
                 <div
-                  className={`inline-flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-br ${project.gradient} mb-6`}
+                  className={`relative w-full h-full mb-4 flex overflow-hidden items-center justify-center rounded-md    shadow-md group`}
                 >
-                  <div className="text-white">{project.icon}</div>
+                  <img src={project.icon} alt="" />
+                   <p className=" leading-relaxed text-sm sm:text-base absolute inset-x-0 bottom-0 bg-black/30 p-2 mt-2 text-white h-3/4 translate-y-full group-hover:translate-y-0 transition-transform duration-300 overflow-hidden">
+                    {project.description}
+                  </p>
                 </div>
 
                 {/* Content */}
@@ -168,9 +171,7 @@ const MyProjects = () => {
                     </p>
                   </div>
 
-                  <p className="text-gray-700 leading-relaxed text-sm sm:text-base">
-                    {project.description}
-                  </p>
+                 
 
                   {/* Features */}
                   <div className="flex flex-wrap gap-2">
@@ -215,10 +216,10 @@ const MyProjects = () => {
               Want to see more of my work?
             </span>
             <a
-              href="https://github.com/Aadarsh-max"
+              href="https://github.com/Getasew12-hub"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-5 py-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-full font-medium hover:from-blue-500 hover:to-purple-500 transition-all duration-300 hover:scale-105"
+              className="px-5 py-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-full font-medium hover:from-blue-500 hover:to-purple-500 transition-all duration-300 hover:scale-105 max-sm:text-sm"
             >
               View GitHub
             </a>

@@ -59,7 +59,7 @@ const About = () => {
   const timeline = [
     {
       year: "2024",
-      event: "Started B.Tech in Computer Science",
+      event: "Started B.Tech in Information Technology",
       desc: "Began my journey into the world of technology",
     },
     {
@@ -75,7 +75,7 @@ const About = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 text-gray-800 px-4 sm:px-8 py-12 sm:py-16 relative overflow-hidden">
+    <div id="about" className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 text-gray-800 px-4 sm:px-8 py-12 sm:py-16 relative overflow-hidden">
       {/* Mouse glow effect */}
       <div
         className="absolute inset-0 opacity-20"
@@ -138,11 +138,11 @@ const About = () => {
               <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-4">
                 Hi there! I'm{" "}
                 <span className="font-bold text-blue-600">
-                  Aadarsh Shrivastav
+                 Getasew Tewachew
                 </span>{" "}
                 👋, a passionate{" "}
                 <span className="font-semibold text-purple-600">
-                  2nd-year B.Tech Computer Science student
+                  3rd-year B.Information Technology student
                 </span>{" "}
                 who believes in the transformative power of technology.
               </p>
@@ -287,7 +287,7 @@ const About = () => {
               I'm always excited to collaborate on interesting projects and
               learn from fellow developers.
             </p>
-            <div className="flex gap-3 sm:gap-4 justify-center flex-wrap">
+            {/* <div className="flex gap-3 sm:gap-4 justify-center flex-wrap">
               <Link
                 to="/projects"
                 className="bg-white text-blue-600 px-6 sm:px-8 py-3 rounded-full font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 hover:scale-105 w-full sm:w-auto"
@@ -300,7 +300,7 @@ const About = () => {
               >
                 Get In Touch
               </Link>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

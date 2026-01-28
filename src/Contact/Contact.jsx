@@ -18,22 +18,22 @@ const Contact = () => {
     {
       icon: <Mail className="w-5 h-5" />,
       label: "Email",
-      value: "aadarshshrivastav01@gmail.com",
+      value: "getasewtewachew910@gmail.com",
     },
     {
       icon: <Mail className="w-5 h-5" />,
       label: "Alternate Email",
-      value: "adarshrivastav.4545@gmail.com",
+      value: "gechtewa2@gmail.com",
     },
     {
       icon: <Phone className="w-5 h-5" />,
       label: "Phone",
-      value: "7620457148",
+      value: "+251945292577",
     },
     {
       icon: <GraduationCap className="w-5 h-5" />,
       label: "Education",
-      value: "B.Tech in Computer Engineering",
+      value: "B.Tech in Information Technology",
     },
   ];
 
@@ -41,56 +41,50 @@ const Contact = () => {
     {
       icon: <Github className="w-5 h-5" />,
       label: "GitHub",
-      link: "https://github.com/Aadarsh-max",
+      link: "https://github.com/Getasew12-hub",
       brandColors: "hover:from-gray-700 hover:to-gray-900",
       borderColor: "border-gray-600/50",
     },
     {
       icon: <Linkedin className="w-5 h-5" />,
       label: "LinkedIn",
-      link: "https://www.linkedin.com/in/aadarsh-shrivastav-686722325",
+      link: "#",
       brandColors: "hover:from-blue-600 hover:to-blue-700",
       borderColor: "border-blue-500/50",
     },
     {
       icon: <Instagram className="w-5 h-5" />,
       label: "Instagram",
-      link: "https://instagram.com/hii_aadarshhh",
+      link: "#",
       brandColors: "hover:from-pink-500 hover:to-purple-600",
       borderColor: "border-pink-400/50",
     },
     {
       icon: <MessageCircle className="w-5 h-5" />,
       label: "WhatsApp",
-      link: "https://wa.me/7620457148",
+      link: "https://wa.me/251905618733",
       brandColors: "hover:from-green-500 hover:to-green-600",
       borderColor: "border-green-400/50",
     },
     {
       icon: <Twitter className="w-5 h-5" />,
       label: "X",
-      link: "https://x.com/aaddyshrivastav",
+      link: "https://x.com/TewachewGe33812",
       brandColors: "hover:from-slate-800 hover:to-black",
       borderColor: "border-slate-600/50",
     },
     {
       icon: <Facebook className="w-5 h-5" />,
       label: "Facebook",
-      link: "https://www.facebook.com/share/196MZezWQY",
+      link: "#",
       brandColors: "hover:from-blue-500 hover:to-blue-600",
       borderColor: "border-blue-400/50",
     },
-    {
-      icon: <Youtube className="w-5 h-5" />,
-      label: "YouTube",
-      link: "https://www.youtube.com/@SkillCoder-By_Aadarsh",
-      brandColors: "hover:from-red-500 hover:to-red-600",
-      borderColor: "border-red-400/50",
-    },
+  
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 flex items-center justify-center px-6 py-12 relative overflow-hidden">
+    <div id="contact" className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 flex items-center justify-center px-6 py-12 relative overflow-hidden">
       {/* Background Animation Elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute -top-40 -right-40 w-80 h-80 bg-gradient-to-br from-blue-200/30 to-purple-200/30 rounded-full blur-3xl animate-pulse"></div>
@@ -136,17 +130,13 @@ const Contact = () => {
           </div>
 
           {/* Header with enhanced typography */}
-          <h1 className="text-4xl lg:text-5xl font-bold text-gray-800 mb-3 text-center leading-tight">
+          <h1 className="text-4xl max-sm:text-3xl lg:text-5xl font-bold text-gray-800 mb-3 text-center leading-tight">
             Contact{" "}
             <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-blue-800 bg-clip-text text-transparent animate-pulse">
-              Aadarsh Shrivastav
+              Getasew Tewachew
             </span>
           </h1>
-          <div className="flex items-center gap-2 mb-6">
-            <div className="h-0.5 w-12 bg-gradient-to-r from-transparent to-blue-400"></div>
-            <p className="text-gray-600 text-lg font-medium">Age: 18 Years</p>
-            <div className="h-0.5 w-12 bg-gradient-to-l from-transparent to-purple-400"></div>
-          </div>
+       
         </div>
 
         {/* Contact Info with staggered animations */}
@@ -164,7 +154,7 @@ const Contact = () => {
                 <p className="text-sm text-gray-600 font-medium group-hover:text-gray-500 transition-colors duration-300">
                   {item.label}
                 </p>
-                <p className="font-semibold text-gray-800 group-hover:text-gray-900 text-lg">
+                <p className="font-semibold text-gray-800 group-hover:text-gray-900 text-lg break-all max-sm:text-sm">
                   {item.value}
                 </p>
               </div>
@@ -209,21 +199,7 @@ const Contact = () => {
 
         {/* Enhanced Action Buttons */}
         <div className="flex flex-col sm:flex-row justify-center gap-4 mt-10">
-          <a
-            href="mailto:aadarshshrivastav01@gmail.com"
-            className="relative px-8 py-4 rounded-xl bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold shadow-lg hover:shadow-2xl hover:scale-110 transition-all duration-500 text-center group overflow-hidden"
-          >
-            {/* Animated background */}
-            <div className="absolute inset-0 bg-gradient-to-r from-purple-600 to-blue-600 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-
-            {/* Shimmer effect */}
-            <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
-
-            <span className="relative z-10 flex items-center justify-center gap-2">
-              <Mail className="w-5 h-5" />
-              Send Email
-            </span>
-          </a>
+       
 
           <a
             href="https://wa.me/7620457148"

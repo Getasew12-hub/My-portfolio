@@ -20,7 +20,7 @@ const Resume = () => {
   const toggleFullscreen = () => setIsFullscreen(!isFullscreen);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 relative overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 relative overflow-hidden mt-16">
       {/* Decorative dots */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-10 left-10 w-16 h-16 bg-blue-400 rounded-full blur-3xl opacity-40" />
@@ -62,7 +62,7 @@ const Resume = () => {
             {/* Control bar */}
             <div className="bg-gradient-to-r from-blue-50 to-indigo-100 p-4 flex items-center justify-between border-b border-blue-200">
               <span className="text-gray-800 font-medium">
-                Aadarsh_Resume.pdf
+                Getasew_Resume.pdf
               </span>
               <button
                 onClick={toggleFullscreen}
@@ -97,7 +97,7 @@ const Resume = () => {
           {/* Primary button */}
           <a
             href="/resume.pdf"
-            download="Aadarsh_Shrivastav_Resume.pdf"
+            download="Getasew_Tewachew_Resume.pdf"
             className="px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold rounded-full shadow-lg hover:scale-105 transition-transform duration-300 flex items-center space-x-3"
           >
             <Download className="w-5 h-5" />

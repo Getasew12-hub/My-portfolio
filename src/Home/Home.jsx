@@ -1,9 +1,16 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
+import About from "../About/About";
+import Skills from "../Skills/Skills";
+import MyProjects from "../Projects/MyProjects";
+import Contact from "../Contact/Contact";
+import { ArrowUp } from "lucide-react";
 
 const Home = () => {
+  const homeContainerRef = React.useRef(null);
   const [isVisible, setIsVisible] = useState(false);
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
+  const [showScroll,Setshowscroll]=useState(false);
 
   useEffect(() => {
     setIsVisible(true);
@@ -19,8 +26,31 @@ const Home = () => {
     return () => window.removeEventListener("mousemove", handleMouseMove);
   }, []);
 
+  useEffect(()=>{
+    function SchrollHight() {
+      const {top}= homeContainerRef.current?.getBoundingClientRect();
+      
+      
+     if(top<-736){
+     Setshowscroll(true);
+     }else{
+      Setshowscroll(false);
+     }
+      }
+    document.addEventListener("scroll",SchrollHight);
+
+  return()=> document.removeEventListener("scroll",SchrollHight);
+  })
+
+ 
+
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 text-gray-800 flex items-center justify-center px-4 sm:px-8 relative overflow-hidden">
+    <div id="top"  className="space-y-10 relative" ref={homeContainerRef} >
+     {showScroll && <a href="#top" className="fixed right-2.5 bottom-0 z-40 h-8 w-8 bg-black/40 rounded-full flex items-center justify-center cursor-pointer hover:bg-gradient-to-tr from-blue-600 to-purple-600 transition-colors duration-300 hover:text-white" >
+<ArrowUp />
+      </a>}
+      
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 text-gray-800 flex items-center justify-center px-4 sm:px-8 relative overflow-hidden max-lg:pt-24 max-lg:pb-16">
       {/* Mouse glow background */}
       <div
         className="absolute inset-0 opacity-20"
@@ -44,7 +74,7 @@ const Home = () => {
       ))}
 
       {/* Main grid */}
-      <div className="max-w-6xl w-full grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-center relative z-10">
+      <div  className="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-12 items-center relative z-10">
         {/* Left content */}
         <div
           className={`transition-all duration-1000 ${
@@ -53,16 +83,16 @@ const Home = () => {
               : "-translate-x-full opacity-0"
           }`}
         >
-          <div className="flex items-center gap-2 mb-6">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold bg-gradient-to-r from-blue-600 via-purple-600 to-blue-800 bg-clip-text text-transparent text-center md:text-left">
-              Hi, I'm Aadarsh
+          <div className="flex items-center gap-2 mb-6 justify-center lg:justify-start">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold bg-gradient-to-r from-blue-600 via-purple-600 to-blue-800 bg-clip-text text-transparent text-center lg:text-left">
+              Hi, I'm Getasew
             </h1>
-            <span className="text-2xl sm:text-3xl md:text-4xl animate-bounce">
+            <span className="text-2xl sm:text-3xl lg:text-4xl animate-bounce">
               👋
             </span>
           </div>
 
-          <div className="mb-8 text-center md:text-left">
+          <div className="mb-8 text-center lg:text-left">
             <div
               className="text-lg sm:text-xl text-blue-600 font-semibold mb-2 opacity-0 animate-fade-in-up"
               style={{ animationDelay: "0.5s", animationFillMode: "forwards" }}
@@ -82,20 +112,20 @@ const Home = () => {
 
           {/* Buttons */}
           <div
-            className="flex flex-wrap justify-center md:justify-start gap-4 opacity-0 animate-fade-in-up"
+            className="flex flex-wrap justify-center lg:justify-start gap-4 opacity-0 animate-fade-in-up"
             style={{ animationDelay: "1.1s", animationFillMode: "forwards" }}
           >
-            <Link to="/projects">
+            <a href="#projects">
               <button className="cursor-pointer bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 sm:px-8 py-3 rounded-full font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 hover:scale-105 w-full sm:w-auto">
                 View My Work
               </button>
-            </Link>
+            </a>
 
-            <Link to="/contact">
+            <a href="#contact">
               <button className="cursor-pointer border-2 border-blue-600 text-blue-600 px-6 sm:px-8 py-3 rounded-full font-semibold hover:bg-blue-600 hover:text-white transition-all duration-300 transform hover:-translate-y-1 w-full sm:w-auto">
                 Get In Touch
               </button>
-            </Link>
+            </a>
           </div>
 
           {/* Skills */}
@@ -103,8 +133,8 @@ const Home = () => {
             className="mt-8 opacity-0 animate-fade-in-up"
             style={{ animationDelay: "1.4s", animationFillMode: "forwards" }}
           >
-            <div className="flex flex-wrap gap-3 justify-center md:justify-start">
-              {["React", "Node.js", "Python", "JavaScript", "Django"].map(
+            <div className="flex flex-wrap gap-3 justify-center lg:justify-start">
+              {["React", "Node.js", "Java", "JavaScript"].map(
                 (skill, index) => (
                   <span
                     key={skill}
@@ -135,7 +165,7 @@ const Home = () => {
             <div className="relative bg-white p-2 rounded-3xl shadow-2xl transform group-hover:scale-105 transition-all duration-500">
               <img
                 src="./channels4_profile.jpg"
-                alt="Aadarsh"
+                alt="getasew"
                 className="w-full h-auto rounded-2xl object-cover"
               />
 
@@ -179,6 +209,15 @@ const Home = () => {
           animation: fade-in-up 0.8s ease-out forwards;
         }
       `}</style>
+
+
+
+     
+    </div>
+      <About  />
+      <Skills />
+      <MyProjects />
+      <Contact />
     </div>
   );
 };

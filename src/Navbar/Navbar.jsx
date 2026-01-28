@@ -1,27 +1,41 @@
-import React, { useState } from "react";
-import { Link } from "react-router-dom";
-import { Menu, X } from "lucide-react"; // icons for mobile menu toggle
+import React, { use, useEffect, useState } from "react";
+import { Link} from "react-router-dom";
 
+import { Menu, X } from "lucide-react"; // icons for mobile menu toggle
+import { useLocation } from "react-router-dom";
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const {hash}=useLocation();
+  
 
+useEffect(()=>{
+const id=hash.replace("#","");
+if(id){
+  const element=document.getElementById(id);
+  if(element){
+    element.scrollIntoView({behavior:"smooth"});
+  }
+}
+
+}
+,[hash])
   return (
-    <nav className="bg-white text-gray-800 shadow-md">
-      <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <nav className="bg-white text-gray-800 shadow-md fixed w-full z-50">
+      <div className="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
         {/* Logo + Title */}
         <div className="flex items-center space-x-2">
           <img
-            src="/aab.jpg"
+            src="/Getasew_portfolio.jpg"
             alt="Logo"
             className="h-10 w-10 rounded-full object-cover"
           />
           <h1 className="text-lg md:text-xl font-bold text-blue-600 tracking-wide">
-            Aadarsh's Portfolio
+            Getasew Portfolio
           </h1>
         </div>
 
         {/* Desktop Menu */}
-        <div className="hidden md:flex space-x-4 text-sm font-medium">
+        <div className="hidden lg:flex space-x-4 text-sm font-medium">
           <Link
             to="/"
             className="px-4 py-2 rounded-full border border-gray-300 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-all duration-300 ease-in-out"
@@ -29,25 +43,25 @@ const Navbar = () => {
             Home
           </Link>
           <Link
-            to="/about"
+            to="/#about"
             className="px-4 py-2 rounded-full border border-gray-300 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-all duration-300 ease-in-out"
           >
             About Me
           </Link>
           <Link
-            to="/skills"
+            to="/#skills"
             className="px-4 py-2 rounded-full border border-gray-300 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-all duration-300 ease-in-out"
           >
             Skills
           </Link>
           <Link
-            to="/projects"
+            to="/#projects"
             className="px-4 py-2 rounded-full border border-gray-300 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-all duration-300 ease-in-out"
           >
             Projects
           </Link>
           <Link
-            to="/contact"
+            to="/#contact"
             className="px-4 py-2 rounded-full border border-gray-300 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-all duration-300 ease-in-out"
           >
             Contact
@@ -68,7 +82,7 @@ const Navbar = () => {
 
         {/* Mobile Hamburger Button */}
         <button
-          className="md:hidden p-2 rounded-md text-gray-700 hover:bg-gray-100"
+          className="lg:hidden p-2 rounded-md text-gray-700 hover:bg-gray-100"
           onClick={() => setIsOpen(!isOpen)}
         >
           {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -77,7 +91,7 @@ const Navbar = () => {
 
       {/* Mobile Menu Dropdown */}
       {isOpen && (
-        <div className="md:hidden px-6 pb-4 space-y-2 text-sm font-medium flex flex-col">
+        <div className="lg:hidden px-6 pb-4 space-y-2 text-sm font-medium flex flex-col">
           <Link
             to="/"
             onClick={() => setIsOpen(false)}
@@ -86,28 +100,28 @@ const Navbar = () => {
             Home
           </Link>
           <Link
-            to="/about"
+            to="/#about"
             onClick={() => setIsOpen(false)}
             className="px-4 py-2 rounded-lg border border-gray-300 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition"
           >
             About Me
           </Link>
           <Link
-            to="/skills"
+            to="/#skills"
             onClick={() => setIsOpen(false)}
             className="px-4 py-2 rounded-lg border border-gray-300 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition"
           >
             Skills
           </Link>
           <Link
-            to="/projects"
+            to="/#projects"
             onClick={() => setIsOpen(false)}
             className="px-4 py-2 rounded-lg border border-gray-300 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition"
           >
             Projects
           </Link>
           <Link
-            to="/contact"
+            to="/#contact"
             onClick={() => setIsOpen(false)}
             className="px-4 py-2 rounded-lg border border-gray-300 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition"
           >
