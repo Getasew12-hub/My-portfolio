@@ -83,7 +83,7 @@ const Resume = () => {
               }`}
             >
               <iframe
-                src="/resume.pdf"
+                src="/Getasew_resume.pdf"
                 title="Resume"
                 className="w-full h-full"
                 onLoad={() => setIsLoading(false)}

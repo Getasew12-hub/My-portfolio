@@ -22,8 +22,8 @@ const MyProjects = () => {
       gradient: "from-blue-600 via-purple-600 to-blue-800",
       tags: ["React", "Node.js", "PostgreSQL", "Stripe"],
       features: ["User Auth", "Product Management", "Payment Integration"],
-      website: "https://notes-frontend-alpha-beryl.vercel.app",
-      github: "https://github.com/Aadarsh-max/QuickScribe",
+      website: "https://adeyabeba-five.vercel.app",
+      github: "https://github.com/Getasew12-hub/pern_ecommerce",
     },
     {
       id: 2,
@@ -48,8 +48,8 @@ const MyProjects = () => {
       gradient: "from-blue-600 via-purple-600 to-blue-800",
       tags: ["React", "Node.js", "Socket.io", "Express.js","PostgreSQL"],
       features: ["Real-time Messaging", "User Authentication", "Online Status"],
-      website: "https://prepmate-ai-nine.vercel.app",
-      github: "https://github.com/Aadarsh-max/PrepMateAI",
+      website: "https://chatty-app-9h1d.onrender.com",
+      github: "https://github.com/Getasew12-hub/Chatty_App",
     },
     {
       id: 4,
@@ -74,8 +74,8 @@ const MyProjects = () => {
       gradient: "from-blue-600 via-purple-600 to-blue-800",
       tags: [ "React", "TMDB API", "PostgreSQL", "Node.js"],
       features: ["User Auth", "Movie Streaming","Search Functionality"," Responsive Design"],
-      website: "https://streamify-app-47nz.onrender.com",
-      github: "https://github.com/Aadarsh-max/Streamify",
+      website: "https://netflix-jo90.onrender.com",
+      github: "https://github.com/Getasew12-hub/Netflix",
     },
     {
       id: 6,
@@ -87,8 +87,8 @@ const MyProjects = () => {
       gradient: "from-blue-600 via-purple-600 to-blue-800",
       tags: ["React", "Node.js", "MongoDB", "Socket.io"],
       features: ["User Profiles", "Matching Algorithm", "Chat Functionality","Swipe Feature"],
-      website: "https://resume-three-cyan.vercel.app",
-      github: "https://github.com/Aadarsh-max/Resume-Builder",
+      website: "https://dating-app-cjii.onrender.com",
+      github: "https://github.com/Getasew12-hub/Dating_app",
     },
   ];
 
